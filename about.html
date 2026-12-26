@@ -32,10 +32,69 @@
   
   
   
+  <link rel="stylesheet" href="assets/theme/css/vedike.css">
+  <style>
+    .vedike-about-section {
+      background: #413d3d;
+      color: #efefef;
+      padding: 32px 0;
+    }
+    .vedike-about-section h2, .vedike-about-section h3 {
+      color: #f7ed4a;
+      font-weight: 600;
+    }
+    .vedike-about-section h2 { font-size: 1.75rem; margin-bottom: 24px; text-align: center; }
+    .vedike-about-section h3 { font-size: 1.25rem; margin: 0 0 16px; }
+    .vedike-convener-timeline {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .vedike-convener-timeline li {
+      background: #302d2d;
+      border-radius: 8px;
+      border-top: 3px solid #f7ed4a;
+      padding: 20px;
+      list-style: none;
+    }
+    .vedike-convener-timeline time,
+    .vedike-convener-dates {
+      display: block;
+      color: #f7ed4a;
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+    }
+    .vedike-convener-timeline strong { display: block; font-size: 1.15rem; }
+    .vedike-convener-timeline small { display: block; color: #e2dddd; margin-top: 5px; }
+    .vedike-kannada-history {
+      max-width: 880px;
+      margin: 0 auto;
+      font-family: "Noto Sans Kannada", "Kannada MN", "Kannada Sangam MN", "Tunga", sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.9;
+    }
+    .vedike-kannada-history h3 { line-height: 1.6; }
+    .vedike-kannada-history p { margin-bottom: 1rem; }
+    .vedike-founding-members {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 24px;
+      padding-left: 1.25rem;
+      margin-bottom: 0;
+    }
+    .vedike-founding-members li { padding-left: 3px; overflow-wrap: anywhere; }
+    @media (max-width: 767px) {
+      .vedike-convener-timeline, .vedike-founding-members { grid-template-columns: 1fr; }
+      .vedike-about-section { padding: 24px 0; }
+    }
+  </style>
 </head>
 <body>
   
-  <section class="menu cid-s7O3dOG8yq" once="menu" id="menu1-a">
+  <section class="menu vedike-menu cid-s7O3dOG8yq" once="menu" id="menu1-a">
 
     
 
@@ -51,25 +110,21 @@
         <div class="menu-logo">
             <div class="navbar-brand">
                 <span class="navbar-logo">
-                    <a href="https://gamakakala.org">
-                         <img src="assets/images/gamakakala-logohight.png" alt="Mobirise" title="" style="height: 6rem;">
+                    <a href="index.html">
+                         <img src="assets/images/gamakakala-logohight.png" alt="Gamaka Kala Vedike home" title="" style="height: 6rem;">
                     </a>
                 </span>
-                <span class="navbar-caption-wrap"><a class="navbar-caption text-success display-5" href="http://www.gamakakala.org">
+                <span class="navbar-caption-wrap"><a class="navbar-caption text-success display-5" href="index.html">
                         Gamaka Kala Vedike</a></span>
             </div>
         </div>
         <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav nav-dropdown" data-app-modern-menu="true"><li class="nav-item">
-                    <a class="nav-link link text-white display-4" href="about.html"><span class="mbrib-info mbr-iconfont mbr-iconfont-btn"></span>
-                        
-                        About Us
-                    </a>
-                </li><li class="nav-item"><a class="nav-link link text-white display-4" href="resource.html"><span class="mobi-mbri mobi-mbri-database mbr-iconfont mbr-iconfont-btn"></span>Resource</a></li><li class="nav-item">
-                    <a class="nav-link link text-white display-4" href="events.html"><span class="socicon socicon-youtube mbr-iconfont mbr-iconfont-btn"></span>
-                        
-                        Events</a>
-                </li></ul>
+            <ul class="navbar-nav nav-dropdown" data-app-modern-menu="true">
+                <li class="nav-item"><a class="nav-link link text-white display-4" href="about.html" aria-current="page">About Us</a></li>
+                <li class="nav-item"><a class="nav-link link text-white display-4" href="initiatives.html">Our Initiatives</a></li>
+                <li class="nav-item"><a class="nav-link link text-white display-4" href="events.html">Events</a></li>
+                <li class="nav-item"><a class="nav-link link text-white display-4" href="resource.html">Resources</a></li>
+            </ul>
             <div class="navbar-buttons mbr-section-btn"><a class="btn btn-sm btn-success display-4" href="https://www.facebook.com/groups/2649922618562160" target="_blank"><span class="socicon socicon-whatsapp mbr-iconfont mbr-iconfont-btn"></span>
                     
                     JOIN</a></div>
@@ -125,14 +180,15 @@
             <div class="row col-12 col-md-12">
                 <div class="col-12 mbr-text mbr-fonts-style display-5 col-md-6">
                     
-                    <p><strong>Co-ordination Committee<br>From September 2025 - Current</strong></p>
+                    <h2 class="mbr-fonts-style display-5"><strong>Current Coordination Committee</strong></h2>
+                    <p>September 2025 – Present</p>
                     <p>
-                        Shreemanth Karthik - Convener<br>
                         Yelleshpura Dattari<br>
-                        Sri Sreekanth<br>
                         Ragu Kattinakere<br>
+                        Sri Sreekanth<br>
+                        Pratap Simha<br>
+                        Shreemanth Karthik - Convener<br>
                         Asha Ganapathi<br>
-                        Pratap Simha
                     </p>
                     <p>We will open up and welcome more people.</p>
                 </div>
@@ -149,6 +205,28 @@
     </div>
 </section>
 
+<section class="vedike-about-section" id="conveners" aria-labelledby="conveners-heading">
+    <div class="container">
+        <h2 id="conveners-heading">Conveners Through the Years</h2>
+        <ol class="vedike-convener-timeline">
+            <li>
+                <span class="vedike-convener-dates">2025–Present</span>
+                <strong>Shreemanth Karthik</strong>
+                <small>Current Convener</small>
+            </li>
+            <li>
+                <span class="vedike-convener-dates">2023–2025</span>
+                <strong>Pratap Simha</strong>
+            </li>
+            <li>
+                <span class="vedike-convener-dates">2020–2023</span>
+                <strong>Ragu Kattinakere</strong>
+                <small>Founding Convener</small>
+            </li>
+        </ol>
+    </div>
+</section>
+
 <section class="mbr-section content5 cid-s7QThJk39C" id="content5-z">
 
     
@@ -159,13 +237,38 @@
         <div class="media-container-row">
             <div class="title col-12 col-md-8">
                 <h2 class="align-center mbr-bold mbr-white pb-3 mbr-fonts-style display-2"><span style="font-weight: normal;">
-                    Background</span></h2>
+                    History and Founding Members</span></h2>
                 <h3 class="mbr-section-subtitle align-center mbr-light mbr-white pb-3 mbr-fonts-style display-5">
-                    An overview of some known timeline and events (Please share more info so we can add and document)</h3>
+                    A record of our origins and early Gamaka programs in North America</h3>
                 
                 
             </div>
         </div>
+    </div>
+</section>
+
+<section class="vedike-about-section" id="founding-members" aria-labelledby="kannada-history-heading">
+    <div class="container">
+        <article class="vedike-kannada-history" lang="kn">
+            <h3 id="kannada-history-heading">ಗಮಕ ಕಲಾ ವೇದಿಕೆ ಉತ್ತರ ಅಮೇರಿಕಾ – ಹಿನ್ನೆಲೆ</h3>
+            <p>ಉತ್ತರ ಅಮೇರಿಕಾದಲ್ಲಿ ಅಂದರೆ ಯು ಎಸ್ ಎ ಮತ್ತು ಕೆನಡಾದಲ್ಲಿ ನೆಲೆಸಿದ ಕನ್ನಡಿಗರಿಂದ  ಗಮಕದ ಕಾರ್ಯಕ್ರಮಗಳು ಕೆಲಕಾಲದಿಂದ ನೆಡೆಯುತ್ತಾ ಬಂದಿದೆ. ಗೀತಾ ಮತ್ತು ಯಲ್ಲೆಶ್ಪುರ ದತ್ತಾತ್ರಿಗಳು 87-88ರಲ್ಲಿ ನ್ಯೂಯಾರ್ಕ್ನಲ್ಲಿ ದೂರ್ವಾಸಾತಿಥ್ಯ ವಾಚನ ಮಾಡಿದ್ದರು. ಅದು ಅಮೇರಿಕಾದಲ್ಲಿ ಮೊದಲು ಇರಬಹುದು. 89ರಲ್ಲಿ ಹೊಸಬಾಳೆ ಸೀತಾರಾಮರಾಯರು ಅಮೇರಿಕಾಕ್ಕೆ ಬಂದಾಗ ೩-೪ಕಡೆ ವಾಚನ ಮಾಡಿದ್ದರೂ ಅಂತಲೂ ತಿಳಿಯಿತು. ನಂತರ ರಾಧಿಕಾ ಮತ್ತು ರಾಮಚಂದ್ರ ಶಾಸ್ತ್ರಿಗಳು ಅಮೇರಿಕಾದಲ್ಲಿ ಕೆಲವು ಕಾರ್ಯಕ್ರಮ ಕೊಟ್ಟಿದ್ದರು. ನಾನೂ ಸಹ ಕೆನಡಾದಲ್ಲಿ 2012ರಲ್ಲಿ ನರಹರಿ ಶರ್ಮಾ ಅವರಲ್ಲಿ ಕೇಳಿ ಹೇಳಿಸಿಕೊಂಡು ವಾಚನ ಮಾಡಿದ್ದೆ. ಕೆನಡಾದಲ್ಲಿ ಬಹುಶ: ಅದು ಮೊದಲು ಇರಬಹುದು. ಸುಧಾ ಮತ್ತು ಶ್ರೀ ಶ್ರೀಕಾಂತ್ ಅವರು 2014ರಲ್ಲಿ ವಾಚನ ವ್ಯಾಖ್ಯಾನ ಮೊದಲಬಾರಿಗೆ ಆಯೋಜನೆ ಮಾಡಿದ್ದರು. ರಾಮಪ್ರಸಾದ್ ಮತ್ತು ಗಣೇಶ ಶರ್ಮಾ ತ್ಯಾಗಲಿ ಅವರು ಕ್ಯಾಲಿಪೋರ್ನಿಯಾದಲ್ಲಿ ಸುಮಾರು 2014ರಿಂದ ಕಾರ್ಯಕ್ರಮ ಮಾಡಿದ್ದಾರೆ. ನಂತರ ನಾವು 2018ರಲ್ಲಿ ಗಮಕ ವೇದಿಕೆ ಕೆನಡಾ ಅಂತ ಮಾಡಿಕೊಂಡು 3 ತಾಸಿನ ಎರಡು ಕ್ರಾರ್ಯಕ್ರಮ - ಗೀತಾ ಮತ್ತು ವೈ ದತ್ತಾತ್ರಿಗಳು ಮತ್ತು ರಾಗು ಕಟ್ಟಿನಕೆರೆ  ಹಾಗು ನವೀನ ಖಂಡಿಕ ಇವರಿಂದ - ಮಾಡಿದ್ದೆವು. ನಂತರ ಪುರಂದರ ಆರಾಧನೆ ಮತ್ತು ಕನ್ನಡ ಸಂಘ ಟೊರಾಂಟೋ ಅವರ ಆಶ್ರಯದಲ್ಲೂ ನಮ್ಮ ಕೆಲವು ಗಮಕ ಕಾರ್ಯಕ್ರಮಗಳು ನೆಡೆದಿವೆ.</p>
+            <p>ಹೀಗಿರುವಾಗ ನಾವೆಲ್ಲ ಗಮಕದಲ್ಲಿ ಆಸಕ್ತಿ ಇರುವವರು ವಾಚನ ವ್ಯಾಖ್ಯನ ಮಾಡಿದವರು ಉತ್ತರ ಅಮೇರಿಕಾದಾದ್ಯಂತ ಇರುವವರು ಒಟ್ಟಿಗೆ ಸೇರಬೇಕು ಪರಸ್ಪರ ಪರಿಚಯಮಾಡಿಕೊಂಡು ಒಗ್ಗಟ್ಟಾಗಿ ಕೆಲಸಮಾಡಬೇಕು ಎಂದು ನಮಗೆ ಸಾಧ್ಯವಾದವರನ್ನೆಲ್ಲ ಸಭೆಸೇರಿಸುವ ಪ್ರಯತ್ನ ಮಾಡಿದೆವು.</p>
+            <p>2020 ಆಗಸ್ಟ್ 11 ಬುಧವಾರದಂದು ನೆಡೆದ ಸಭೆಯಲ್ಲಿ ಗಮಕ ಕಲಾ ವೇದಿಕೆ ಉತ್ತರ ಅಮೇರಿಕಾ ಅಥವಾ <span lang="en" style="font-family: Rubik, sans-serif;">Gamaka Art Association North America</span> ಎಂಬ ಸಂಘವನ್ನು ಆರಂಭಿಸಬೇಕು ಎನ್ನುವ ಪ್ರಸ್ತಾಪವನ್ನು ಸರ್ವಾನುಮತದಿಂದ ಸ್ವೀಕರಿಸಲಾಯಿತು. ಇದರ ವಿಧ್ಯುಕ್ತವಾದ ಉದ್ಘಾಟನೆಯನ್ನು ಮಾಡುವುದರ ಮೂಲಕ ನಮ್ಮ ಚಟುವಟಿಕೆಗಳನ್ನು ಆರಂಭಿಸಬೇಕು ಎಂದು ಮುಂದಾಗುತ್ತಿದ್ದೇವೆ.</p>
+            <h3>ಇದರ ಹಿಂದಿನ ಜನರು:</h3>
+            <ul class="vedike-founding-members">
+                <li>ಶ್ರೀಮತೀ ಗಿತಾ ಮತ್ತು ಯಲ್ಲೇಶ್ಪುರ ದತ್ತಾತ್ರಿ - ನ್ಯೂಯಾರ್ಕ್</li>
+                <li>ಶ್ರೀ ರಾಗು ಕಟ್ಟಿನಕೆರೆ - ಕೆನಡಾ</li>
+                <li>ಶ್ರೀ ಗಣೇಶ್ ಶರ್ಮಾ ತ್ಯಾಗಲಿ - ಕ್ಯಾಲಿಪೋರ್ನಿಯಾ</li>
+                <li>ಶ್ರೀಮತೀ ಸುಧಾ ಮತ್ತು ಶ್ರೀ ಶ್ರೀಕಾಂತ್ - ಕೆನಡಾ</li>
+                <li>ಶ್ರೀ ನವೀನ ಖಂಡಿಕ - ಕೆನಡಾ</li>
+                <li>ಶ್ರೀ ಯಲ್ಲೇಶ್ಪುರ ಜಯರಾಮ್ - ಫ್ಲಾರಿಡ</li>
+                <li>ಶ್ರೀ ಹೊಸಹಳ್ಳಿ ರಾಮಸ್ವಾಮಿ - ಕೆನಡಾ</li>
+                <li>ಶ್ರೀಮತೀ ರಾಧಿಕಾ ಮತ್ತು ರಾಮಚಂದ್ರ ಶಾಸ್ತ್ರಿ - ನ್ಯೂಜೆರ್ಸಿ</li>
+                <li>ಶ್ರೀ ರಾಮಪ್ರಸಾದ್ ಕೆ ವಿ -ಕ್ಯಾಲಿಪೋರ್ನಿಯಾ</li>
+                <li>ಶ್ರೀ ಪ್ರತಾಪ ಸಿಂಹ - ಕ್ಯಾಲಿಪೋರ್ನಿಯಾ</li>
+                <li>ಶ್ರೀ ಶ್ರೀಮಂತ ಕಾರ್ತೀಕ್ - ಕ್ಯಾಲಿಪೋರ್ನಿಯಾ</li>
+            </ul>
+        </article>
     </div>
 </section>
 
@@ -175,6 +278,7 @@
     <div class="container">
         <div class="media-container-row">
             <div class="mbr-text counter-container col-12 col-md-8 mbr-fonts-style display-7">
+                <h3 class="mbr-fonts-style display-5 mb-4">Historical Timeline (English)</h3>
                 <ol>
                     <li>In 1987-88 Smt/Shri Geetha and Y Dattari performed <strong>Durvasathithya </strong><span style="font-style: italic;">Vaachana Vyakhyana</span><strong>&nbsp;</strong>in Newyork Ganesh Hindu Temple. Since then they have performed in many places.</li><li>In 1989 Hosabale Seetharamarayaru visited the USA and performed 3-4 vaachana events in some cities of the USA.</li><li>Since then other Gamaka events have taken place including by Smt Radhika and Shri Ramacharandra Shastry in the USA.</li>
                     <li>In Canada Shri Ragu Kattinakere performed <strong><em>Harishandra Kaavya</em></strong> at Kannada Sangha Toronto in In 2012 (Vachana Vyakhyana). Later only Vaachana in 2013 at Chicago, USA.</li>

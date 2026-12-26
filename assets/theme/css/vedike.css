@@ -1,0 +1,214 @@
+/* Vedike's hand-maintained additions to the Mobirise export. */
+:root {
+    --vedike-charcoal: #413d3d;
+    --vedike-card: #302d2d;
+    --vedike-gold: #f7ed4a;
+    --vedike-text: #fff;
+    --vedike-muted: #e2dddd;
+}
+
+/* Leave the existing Mobirise fixed menu and mobile toggle intact. */
+.vedike-menu .navbar .navbar-logo img {
+    max-height: 64px;
+    width: auto;
+}
+.vedike-menu .navbar .menu-logo .navbar-brand {
+    margin-left: clamp(1rem, 3vw, 3rem);
+}
+.vedike-menu .navbar .menu-logo .navbar-brand .navbar-caption-wrap .navbar-caption {
+    padding-right: 1rem;
+}
+.vedike-menu .navbar.navbar-toggleable-sm .navbar-collapse {
+    padding-right: clamp(1rem, 3vw, 3rem);
+}
+.vedike-menu .navbar .nav-item a {
+    white-space: nowrap;
+    margin-inline: .55rem !important;
+}
+.vedike-menu .navbar .nav-link[aria-current="page"] {
+    color: var(--vedike-gold) !important;
+}
+.vedike-menu .navbar a:focus-visible,
+.vedike-quick-card:focus-visible,
+.vedike-watch-link:focus-visible {
+    outline: 2px solid var(--vedike-gold);
+    outline-offset: 4px;
+}
+
+/* Compact, uncropped banner with quick links visible immediately. */
+.vedike-hero,
+.vedike-initiatives {
+    background: var(--vedike-charcoal);
+    color: var(--vedike-text);
+    padding: 100px 0 20px;
+}
+.vedike-hero {
+    text-align: center;
+}
+.vedike-hero h1,
+.vedike-page-heading h1 {
+    color: var(--vedike-text);
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    font-weight: 600;
+    margin: 0 0 .25rem;
+}
+.vedike-subtitle {
+    color: var(--vedike-muted);
+    font-size: 1rem;
+    margin: 0 0 .65rem;
+}
+.vedike-banner {
+    display: block;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 180px;
+    object-fit: contain;
+    margin: 0 auto .75rem;
+}
+.vedike-intro {
+    margin: 0 auto;
+    max-width: 760px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+.vedike-quick-links {
+    background: var(--vedike-charcoal);
+    padding: 0 0 28px;
+}
+.vedike-quick-grid,
+.vedike-initiative-grid {
+    display: grid;
+    gap: 16px;
+}
+.vedike-quick-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.vedike-quick-card,
+.vedike-initiative-card {
+    background: var(--vedike-card);
+    color: var(--vedike-text);
+    border: 1px solid #645c50;
+    border-radius: 10px;
+    padding: 20px 16px;
+}
+.vedike-quick-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    text-decoration: none;
+    transition: border-color .15s ease, background-color .15s ease;
+}
+.vedike-quick-card:hover,
+.vedike-quick-card:focus-visible {
+    border-color: var(--vedike-gold);
+    background: #382f25;
+    color: var(--vedike-text);
+    text-decoration: none;
+}
+.vedike-icon {
+    color: var(--vedike-gold);
+    font-size: 2rem;
+    line-height: 1;
+    margin-bottom: .75rem;
+}
+.vedike-quick-card h2,
+.vedike-initiative-card h2 {
+    color: var(--vedike-gold);
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.35;
+    margin: 0 0 .4rem;
+}
+.vedike-quick-card p,
+.vedike-initiative-card p {
+    color: var(--vedike-muted);
+    font-size: .95rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Dedicated initiatives page. */
+.vedike-initiatives {
+    padding-bottom: 48px;
+}
+.vedike-page-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+.vedike-page-heading p {
+    color: var(--vedike-muted);
+    margin: .5rem 0 0;
+}
+.vedike-initiative-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.vedike-initiative-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+}
+.vedike-initiative-card p {
+    flex-grow: 1;
+    margin-bottom: 1rem;
+}
+.vedike-watch-link {
+    color: var(--vedike-gold);
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: .2em;
+}
+.vedike-watch-link:hover {
+    color: #fff9a4;
+    text-decoration: underline;
+}
+@media (max-width: 1023px) {
+    .vedike-hero,
+    .vedike-initiatives {
+        padding-top: 100px;
+    }
+}
+@media (max-width: 767px) {
+    .vedike-menu .navbar .navbar-logo img {
+        max-height: 44px;
+    }
+    .vedike-menu .navbar .menu-logo .navbar-brand .navbar-caption-wrap .navbar-caption {
+        font-size: 1.1rem;
+        padding-right: 0;
+    }
+    .vedike-menu .navbar .menu-logo .navbar-brand {
+        max-width: calc(100vw - 60px);
+    }
+    .vedike-hero {
+        padding-bottom: 16px;
+    }
+    .vedike-banner {
+        max-height: 145px;
+    }
+    .vedike-quick-grid,
+    .vedike-initiative-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+    .vedike-quick-card {
+        padding: 16px 10px;
+    }
+    .vedike-quick-card h2 {
+        font-size: 1rem;
+    }
+    .vedike-quick-card p {
+        font-size: .875rem;
+    }
+}
+@media (max-width: 480px) {
+    .vedike-initiative-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .vedike-quick-card {
+        transition: none;
+    }
+}
